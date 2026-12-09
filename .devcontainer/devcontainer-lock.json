@@ -1,9 +1,9 @@
 {
   "features": {
     "ghcr.io/faangbait/dnf-features/claude:1": {
-      "version": "1.0.7",
-      "resolved": "ghcr.io/faangbait/dnf-features/claude@sha256:7a447951818a182620941616fc0adec4525a0ae90eb910b5aef8337b81728bb3",
-      "integrity": "sha256:7a447951818a182620941616fc0adec4525a0ae90eb910b5aef8337b81728bb3"
+      "version": "1.0.8",
+      "resolved": "ghcr.io/faangbait/dnf-features/claude@sha256:400c1c4c3e788514af6775f5a4770f6a1331d408234ef3b2b4c063ee762ae485",
+      "integrity": "sha256:400c1c4c3e788514af6775f5a4770f6a1331d408234ef3b2b4c063ee762ae485"
     },
     "ghcr.io/faangbait/dnf-features/faangbait-skills:1": {
       "version": "1.0.0",
@@ -11,14 +11,14 @@
       "integrity": "sha256:a3a145ff32c065aaa1daf02d27a215a20fb2f26572b2f09860a5a7db521f4c71"
     },
     "ghcr.io/faangbait/dnf-features/grok:1": {
-      "version": "1.0.6",
-      "resolved": "ghcr.io/faangbait/dnf-features/grok@sha256:e3f3781d9995e4e1f65b05e29cfaa19282c4db5dd87dfefd08a5e367f6d37a5e",
-      "integrity": "sha256:e3f3781d9995e4e1f65b05e29cfaa19282c4db5dd87dfefd08a5e367f6d37a5e"
+      "version": "1.0.7",
+      "resolved": "ghcr.io/faangbait/dnf-features/grok@sha256:c719fe92da1396094bf0bbda8ea5dac95f9da73c700cf596f4ce28de3693dc8e",
+      "integrity": "sha256:c719fe92da1396094bf0bbda8ea5dac95f9da73c700cf596f4ce28de3693dc8e"
     },
     "ghcr.io/faangbait/dnf-features/secure-containers:1": {
-      "version": "1.0.1",
-      "resolved": "ghcr.io/faangbait/dnf-features/secure-containers@sha256:5d94fd05bccfb3845c9041967d9091b346bf29c86023cf9f3e78c0106b47e1cc",
-      "integrity": "sha256:5d94fd05bccfb3845c9041967d9091b346bf29c86023cf9f3e78c0106b47e1cc"
+      "version": "1.0.2",
+      "resolved": "ghcr.io/faangbait/dnf-features/secure-containers@sha256:2905bd2e21f1a9b61e6c861eca581156b737d4ced74e29df35c1891964f4639c",
+      "integrity": "sha256:2905bd2e21f1a9b61e6c861eca581156b737d4ced74e29df35c1891964f4639c"
     }
   }
 }
