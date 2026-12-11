@@ -3,7 +3,7 @@
 # (see renovate.json). The runner version is the FROM tag in the Dockerfile.
 
 # renovate: datasource=github-tags depName=aws/aws-cli
-AWS_CLI_VERSION="2.42.5"
+AWS_CLI_VERSION="2.43.5"
 # renovate: datasource=github-releases depName=cli/cli
 GH_CLI_VERSION="2.106.0"
 # renovate: datasource=github-releases depName=git-lfs/git-lfs
