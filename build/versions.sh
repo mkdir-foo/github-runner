@@ -9,7 +9,7 @@ GH_CLI_VERSION="2.106.0"
 # renovate: datasource=github-releases depName=git-lfs/git-lfs
 GIT_LFS_VERSION="3.8.1"
 # renovate: datasource=github-releases depName=PowerShell/PowerShell
-PWSH_VERSION="7.6.10"
+PWSH_VERSION="7.6.11"
 # renovate: datasource=github-releases depName=mikefarah/yq
 YQ_VERSION="4.54.3"
 # renovate: datasource=github-releases depName=astral-sh/uv
