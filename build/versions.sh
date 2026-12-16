@@ -11,7 +11,7 @@ GIT_LFS_VERSION="3.8.1"
 # renovate: datasource=github-releases depName=PowerShell/PowerShell
 PWSH_VERSION="7.6.10"
 # renovate: datasource=github-releases depName=mikefarah/yq
-YQ_VERSION="4.54.3"
+YQ_VERSION="4.55.1"
 # renovate: datasource=github-releases depName=astral-sh/uv
 UV_VERSION="0.13.10"
 
